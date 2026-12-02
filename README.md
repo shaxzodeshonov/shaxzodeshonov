@@ -8,6 +8,9 @@ Over the past few years, I've focused on programming fundamentals, algorithms, a
 
 #### 🔭 I'm currently working on ...
 
+**<img width="15" height="15" alt="shohmot" src="https://raw.githubusercontent.com/shaxzodeshonov/shohmot/main/public/favicon.svg" />
+[shohmot](https://github.com/shaxzodeshonov/shohmot)** — dashboard of chess progress so far. → [live](https://shohmot.app/)
+
 **<img width="15" height="15" alt="image" src="https://github.com/user-attachments/assets/136d6fac-0f9a-4515-82b5-3b2f40332e02" />
 [thngstbuy](https://github.com/shaxzodeshonov/thngstbuy)** — a shared list for things you're thinking about buying. Every item holds a price and three notes: which model, where, and why. No accounts — the URL is the credential.
 `React 19 · TypeScript · Express 5 · SQLite` → [live](https://thngstbuy.vercel.app)
